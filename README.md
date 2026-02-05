@@ -60,7 +60,7 @@ A modern, full-featured e-commerce web application built with React, featuring p
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/ecommerce-react-app.git
+git clone https://github.com/yogesh303/ecommerce-react-app.git
 cd ecommerce-react-app
 ```
 
@@ -210,27 +210,4 @@ Contributions are welcome! Please follow these steps:
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 👤 Author
-
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
-
-## 🙏 Acknowledgments
-
-- Font Awesome for icons
-- Bootstrap for grid system
-- React community for amazing tools
-- Inspiration from modern e-commerce platforms
-
-## 📞 Support
-
-For support, email your-email@example.com or create an issue in this repository.
-
 ---
-
-Made with ❤️ using React
